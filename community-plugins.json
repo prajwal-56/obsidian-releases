@@ -31155,5 +31155,12 @@
     "author": "Coldhan258",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Local Background Image Server – Map Local Folders to HTTP Services to Fix Obsidian’s Limitation of Only Accepting Online URLs for Wallpapers",
     "repo": "coldhan258/obsidian-local-bg-image-server"
+  },
+  {
+    "id":"wooHoo",
+    "name":"Woo Hoo" ,
+    "author":"prawmathean AKA prajwal",
+    "description": "Plays a celebratory GIF every time you check off a task. A tiny dopamine hit for small wins.",
+    "repo":"prajwal-56/WooHooMD"
   }
-]
+  ]
