@@ -46954,5 +46954,12 @@
     "author": "Garry",
     "description": "右侧对话 + 划词悬浮沟通，支持模型切换与用量查看，初期对接 Gemini，可扩展多模型。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "curryhendry/margin-ai"
-  }
+  },
+      {
+      "id": "doneut",
+      "name": "Doneut",
+      "author": "Prajwal",
+      "description": "Displays a live progress ring next to headings that contain checkboxes. Fully customisable - colours, size, stroke, animation speed, and more.",
+      "repo": "prajwal-56/doneut"
+    }
 ]
